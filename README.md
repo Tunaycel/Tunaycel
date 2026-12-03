@@ -21,9 +21,12 @@ Refreshed daily from the GitHub API. Each card opens my pull requests in that pr
 
 <!-- OSS:START -->
 <a href="https://github.com/Git-Hospital/helmbulance/pulls?q=is%3Apr+author%3ATunaycel"><img alt="Git-Hospital/helmbulance: 11 merged, 0 in review" src="assets/oss/Git-Hospital--helmbulance.svg" width="100%"></a>
+<a href="https://github.com/nordstjernen-web/nordstjernen-sol-browser/pulls?q=is%3Apr+author%3ATunaycel"><img alt="nordstjernen-web/nordstjernen-sol-browser: 8 merged, 4 in review" src="assets/oss/nordstjernen-web--nordstjernen-sol-browser.svg" width="100%"></a>
 <a href="https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3ATunaycel"><img alt="assistant-ui/assistant-ui: 5 merged, 0 in review" src="assets/oss/assistant-ui--assistant-ui.svg" width="100%"></a>
 <a href="https://github.com/voxgig/apidef/pulls?q=is%3Apr+author%3ATunaycel"><img alt="voxgig/apidef: 1 merged, 0 in review" src="assets/oss/voxgig--apidef.svg" width="100%"></a>
 <a href="https://github.com/anthropics/sandbox-runtime/pulls?q=is%3Apr+author%3ATunaycel"><img alt="anthropics/sandbox-runtime: 0 merged, 2 in review" src="assets/oss/anthropics--sandbox-runtime.svg" width="100%"></a>
+<a href="https://github.com/qmonnet/awesome-ebpf/pulls?q=is%3Apr+author%3ATunaycel"><img alt="qmonnet/awesome-ebpf: 0 merged, 1 in review" src="assets/oss/qmonnet--awesome-ebpf.svg" width="100%"></a>
+<a href="https://github.com/magnologan/awesome-k8s-security/pulls?q=is%3Apr+author%3ATunaycel"><img alt="magnologan/awesome-k8s-security: 0 merged, 1 in review" src="assets/oss/magnologan--awesome-k8s-security.svg" width="100%"></a>
 <a href="https://github.com/UKGovernmentBEIS/control-arena/pulls?q=is%3Apr+author%3ATunaycel"><img alt="UKGovernmentBEIS/control-arena: 0 merged, 1 in review" src="assets/oss/UKGovernmentBEIS--control-arena.svg" width="100%"></a>
 <!-- OSS:END -->
 
