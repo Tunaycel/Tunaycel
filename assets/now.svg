@@ -1,27 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="254" viewBox="0 0 840 254" role="img" aria-label="BlueSense: Back End Developer, intern since Sep 2026. Smart Beauty&#39;s AWS infrastructure and two new apps; 23+ merged PRs with regression tests Voxgig: Open Source Contributor since Oct 2026. Resend SDK on Voxgig tooling (522 tests) and a critical article on Jostraca Nest2Move: Software Development, intern since Mar 2026. Pro2Move procurement, JWT auth, a local Ollama/Qwen pipeline over ~110 sites Birthday Messaging: Software Dev &amp; Cybersecurity, intern since Oct 2026. Multi-tier admin dashboard with role-based access across four account levels">
-<rect x="0.5" y="0.5" width="839" height="253" rx="10" fill="#0d1117" stroke="#30363d"/>
-
-<circle cx="27" cy="35" r="4" fill="#3fb950"/>
-<text x="42" y="40" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">BlueSense</text>
-<text x="196" y="40" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14">Back End Developer, intern</text>
-<text x="820" y="40" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">since Sep 2026</text>
-<text x="196" y="60" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13">Smart Beauty&#39;s AWS infrastructure and two new apps; 23+ merged PRs with regression tests</text>
-<line x1="20" y1="71.5" x2="820" y2="71.5" stroke="#30363d" stroke-dasharray="2 4"/>
-<circle cx="27" cy="93" r="4" fill="#3fb950"/>
-<text x="42" y="98" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Voxgig</text>
-<text x="196" y="98" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14">Open Source Contributor</text>
-<text x="820" y="98" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">since Oct 2026</text>
-<text x="196" y="118" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13">Resend SDK on Voxgig tooling (522 tests) and a critical article on Jostraca</text>
-<line x1="20" y1="129.5" x2="820" y2="129.5" stroke="#30363d" stroke-dasharray="2 4"/>
-<circle cx="27" cy="151" r="4" fill="#3fb950"/>
-<text x="42" y="156" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Nest2Move</text>
-<text x="196" y="156" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14">Software Development, intern</text>
-<text x="820" y="156" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">since Mar 2026</text>
-<text x="196" y="176" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13">Pro2Move procurement, JWT auth, a local Ollama/Qwen pipeline over ~110 sites</text>
-<line x1="20" y1="187.5" x2="820" y2="187.5" stroke="#30363d" stroke-dasharray="2 4"/>
-<circle cx="27" cy="209" r="4" fill="#3fb950"/>
-<text x="42" y="214" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Birthday Messaging</text>
-<text x="196" y="214" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14">Software Dev &amp; Cybersecurity, intern</text>
-<text x="820" y="214" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">since Oct 2026</text>
-<text x="196" y="234" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13">Multi-tier admin dashboard with role-based access across four account levels</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="354" viewBox="0 0 880 354" role="img" aria-label="Now: BlueSense back end, Voxgig open source, Nest2Move, Birthday Messaging, B.Eng. thesis">
+<style>text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}</style>
+<rect x="0.5" y="0.5" width="879" height="353" rx="10" fill="#06080c" stroke="#1b2330"/>
+<rect x="28" y="27" width="10" height="10" fill="#2aa7d6"/>
+<text x="48" y="38" font-size="17" font-weight="700" fill="#e6edf3">now</text>
+<text x="92.6" y="38" font-size="13" fill="#7d8590">kubectl get pods -n career</text>
+<text x="28" y="86" font-size="11" fill="#7d8590">NAME</text><text x="304" y="86" font-size="11" fill="#7d8590">READY</text><text x="370" y="86" font-size="11" fill="#7d8590">STATUS</text><text x="478" y="86" font-size="11" fill="#7d8590">AGE</text><text x="540" y="86" font-size="11" fill="#7d8590">NOTES</text>
+<g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.100;0.200;1" dur="3s" fill="freeze"/>
+<text x="28" y="120" font-size="14" font-weight="700" fill="#9fe3ff">bluesense/backend</text>
+<text x="28" y="138" font-size="12" fill="#7d8590">Back End Developer · intern</text>
+<text x="304" y="120" font-size="13" fill="#c9d1d9">1/1</text>
+<rect x="370" y="111" width="8" height="8" fill="#2aa7d6"/>
+<text x="384" y="120" font-size="13" fill="#c9d1d9">Running</text>
+<text x="478" y="120" font-size="13" fill="#c9d1d9">3mo</text>
+<text x="540" y="120" font-size="13" fill="#c9d1d9">Smart Beauty AWS infra · 2 new apps</text>
+<line x1="28" y1="150" x2="852" y2="150" stroke="#1b2330" stroke-dasharray="2 4"/></g>
+<g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.200;0.300;1" dur="3s" fill="freeze"/>
+<text x="28" y="168" font-size="14" font-weight="700" fill="#9fe3ff">voxgig/open-source</text>
+<text x="28" y="186" font-size="12" fill="#7d8590">Open Source Contributor</text>
+<text x="304" y="168" font-size="13" fill="#c9d1d9">1/1</text>
+<rect x="370" y="159" width="8" height="8" fill="#2aa7d6"/>
+<text x="384" y="168" font-size="13" fill="#c9d1d9">Running</text>
+<text x="478" y="168" font-size="13" fill="#c9d1d9">2mo</text>
+<text x="540" y="168" font-size="13" fill="#c9d1d9">Resend SDK · 522 tests · Jostraca essay</text>
+<line x1="28" y1="198" x2="852" y2="198" stroke="#1b2330" stroke-dasharray="2 4"/></g>
+<g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.300;0.400;1" dur="3s" fill="freeze"/>
+<text x="28" y="216" font-size="14" font-weight="700" fill="#9fe3ff">nest2move/dev</text>
+<text x="28" y="234" font-size="12" fill="#7d8590">Software Development · intern</text>
+<text x="304" y="216" font-size="13" fill="#c9d1d9">1/1</text>
+<rect x="370" y="207" width="8" height="8" fill="#2aa7d6"/>
+<text x="384" y="216" font-size="13" fill="#c9d1d9">Running</text>
+<text x="478" y="216" font-size="13" fill="#c9d1d9">9mo</text>
+<text x="540" y="216" font-size="13" fill="#c9d1d9">JWT auth · local LLM over ~110 sites</text>
+<line x1="28" y1="246" x2="852" y2="246" stroke="#1b2330" stroke-dasharray="2 4"/></g>
+<g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.400;0.500;1" dur="3s" fill="freeze"/>
+<text x="28" y="264" font-size="14" font-weight="700" fill="#9fe3ff">birthday-msg/sec</text>
+<text x="28" y="282" font-size="12" fill="#7d8590">Software Dev &amp; Cybersecurity · intern</text>
+<text x="304" y="264" font-size="13" fill="#c9d1d9">1/1</text>
+<rect x="370" y="255" width="8" height="8" fill="#2aa7d6"/>
+<text x="384" y="264" font-size="13" fill="#c9d1d9">Running</text>
+<text x="478" y="264" font-size="13" fill="#c9d1d9">2mo</text>
+<text x="540" y="264" font-size="13" fill="#c9d1d9">RBAC admin dashboard, 4 account tiers</text>
+<line x1="28" y1="294" x2="852" y2="294" stroke="#1b2330" stroke-dasharray="2 4"/></g>
+<g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.500;0.600;1" dur="3s" fill="freeze"/>
+<text x="28" y="312" font-size="14" font-weight="700" fill="#9fe3ff">wsb-merito/thesis</text>
+<text x="28" y="330" font-size="12" fill="#7d8590">B.Eng. Computer Science · final year</text>
+<text x="304" y="312" font-size="13" fill="#c9d1d9">1/1</text>
+<rect x="370" y="303" width="8" height="8" fill="#f0a830"/>
+<text x="384" y="312" font-size="13" fill="#c9d1d9">Writing</text>
+<text x="478" y="312" font-size="13" fill="#c9d1d9">—</text>
+<text x="540" y="312" font-size="13" fill="#c9d1d9">defence Feb 2027 · see thesis below</text>
+</g>
 </svg>

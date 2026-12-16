@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="306" viewBox="0 0 880 306" role="img" aria-label="Thesis: automated incident response under Zero Trust, MTTR reduction in Microsoft Azure IaaS">
+<style>text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}</style>
+<rect x="0.5" y="0.5" width="879" height="305" rx="10" fill="#06080c" stroke="#1b2330"/>
+<rect x="28" y="27" width="10" height="10" fill="#2aa7d6"/>
+<text x="48" y="38" font-size="17" font-weight="700" fill="#e6edf3">thesis</text>
+<text x="123.2" y="38" font-size="13" fill="#7d8590">cat thesis.md</text>
+<text x="28" y="72" font-size="16" font-weight="700" fill="#e6edf3">Automated incident response under Zero Trust</text>
+<text x="28" y="94" font-size="13" fill="#7d8590">MTTR reduction in Microsoft Azure IaaS · B.Eng., defence Feb 2027</text>
+<rect x="170" y="147" width="3" height="3" fill="#0b3b52"/><rect x="178" y="147" width="3" height="3" fill="#0b3b52"/><rect x="186" y="147" width="3" height="3" fill="#0b3b52"/><rect x="342" y="147" width="3" height="3" fill="#0b3b52"/><rect x="350" y="147" width="3" height="3" fill="#0b3b52"/><rect x="358" y="147" width="3" height="3" fill="#0b3b52"/><rect x="514" y="147" width="3" height="3" fill="#0b3b52"/><rect x="522" y="147" width="3" height="3" fill="#0b3b52"/><rect x="530" y="147" width="3" height="3" fill="#0b3b52"/><rect x="686" y="147" width="3" height="3" fill="#0b3b52"/><rect x="694" y="147" width="3" height="3" fill="#0b3b52"/><rect x="702" y="147" width="3" height="3" fill="#0b3b52"/>
+<rect x="28" y="120" width="136" height="56" rx="6" fill="#0a0e14" stroke="#f0a830"/>
+<text x="40" y="144" font-size="13" font-weight="700" fill="#e6edf3">attacker</text>
+<text x="40" y="162" font-size="11" fill="#7d8590">ssh brute-force</text>
+<rect x="200" y="120" width="136" height="56" rx="6" fill="#0a0e14" stroke="#1b2330"/>
+<text x="212" y="144" font-size="13" font-weight="700" fill="#e6edf3">vm · sshd</text>
+<text x="212" y="162" font-size="11" fill="#7d8590">auth logs</text>
+<rect x="372" y="120" width="136" height="56" rx="6" fill="#0a0e14" stroke="#1b2330"/>
+<text x="384" y="144" font-size="13" font-weight="700" fill="#e6edf3">sentinel</text>
+<text x="384" y="162" font-size="11" fill="#7d8590">KQL rule fires</text>
+<rect x="544" y="120" width="136" height="56" rx="6" fill="#0a0e14" stroke="#1b2330"/>
+<text x="556" y="144" font-size="13" font-weight="700" fill="#e6edf3">logic app</text>
+<text x="556" y="162" font-size="11" fill="#7d8590">playbook runs</text>
+<rect x="716" y="120" width="136" height="56" rx="6" fill="#0a0e14" stroke="#2aa7d6"/>
+<text x="728" y="144" font-size="13" font-weight="700" fill="#e6edf3">nsg</text>
+<text x="728" y="162" font-size="11" fill="#7d8590">deny source ip</text>
+<rect x="166" y="144" width="8" height="8" fill="#f0a830">
+<animate attributeName="x" values="166;190;190;338;362;362;510;534;534;682;706;706;706" keyTimes="0.000;0.120;0.200;0.200;0.320;0.400;0.400;0.520;0.600;0.600;0.720;0.800;1.000" dur="6s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;1;0;1;1;0;1;1;0;1;1;0;0" keyTimes="0.000;0.120;0.200;0.200;0.320;0.400;0.400;0.520;0.600;0.600;0.720;0.800;1.000" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+<animate attributeName="fill" values="#f0a830;#9fe3ff;#9fe3ff" keyTimes="0.000;0.400;1.000" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+</rect>
+<text x="852" y="198" font-size="12" fill="#2aa7d6" text-anchor="end">✓ blocked, no human in the loop<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.78;0.82;0.97;1" dur="6s" repeatCount="indefinite"/></text>
+<text x="28" y="226" font-size="12" fill="#c9d1d9">MTTR split into ingestion, detection and response latency over repeated scripted trials</text>
+<text x="28" y="246" font-size="12" fill="#c9d1d9">7 Terraform modules · one-command deploy and teardown · least-privilege identities · CI on every PR</text>
+<rect x="28" y="262" width="145.6" height="22" rx="4" fill="none" stroke="#1b2330"/><text x="36" y="277" font-size="12" fill="#2aa7d6">Microsoft Sentinel</text><rect x="181.6" y="262" width="37.6" height="22" rx="4" fill="none" stroke="#1b2330"/><text x="189.6" y="277" font-size="12" fill="#2aa7d6">KQL</text><rect x="227.2" y="262" width="88" height="22" rx="4" fill="none" stroke="#1b2330"/><text x="235.2" y="277" font-size="12" fill="#2aa7d6">Logic Apps</text><rect x="323.2" y="262" width="109.6" height="22" rx="4" fill="none" stroke="#1b2330"/><text x="331.2" y="277" font-size="12" fill="#2aa7d6">Azure Monitor</text><rect x="440.8" y="262" width="80.8" height="22" rx="4" fill="none" stroke="#1b2330"/><text x="448.8" y="277" font-size="12" fill="#2aa7d6">Terraform</text><rect x="529.6" y="262" width="124" height="22" rx="4" fill="none" stroke="#1b2330"/><text x="537.6" y="277" font-size="12" fill="#2aa7d6">NIST SP 800-207</text>
+</svg>

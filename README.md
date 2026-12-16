@@ -1,74 +1,46 @@
-<a href="https://www.huseyintunaycelik.xyz"><img alt="Hüseyin Tunay Çelik, software engineer in Wrocław: full-stack, cloud and AI engineering" src="assets/header.svg" width="100%"></a>
+<a href="https://www.huseyintunaycelik.xyz"><img alt="Hüseyin Tunay Çelik, software engineer in Wrocław. The last year of contributions forms the name." src="assets/hero.svg" width="100%"></a>
 
 <p align="center">
-  <a href="https://www.huseyintunaycelik.xyz"><img alt="Portfolio: huseyintunaycelik.xyz" src="assets/btn-portfolio.svg" height="48"></a>
-  <a href="https://linkedin.com/in/huseyin-tunay-celik"><img alt="LinkedIn: huseyin-tunay-celik" src="assets/btn-linkedin.svg" height="48"></a>
-  <a href="mailto:h.tunay.celik@gmail.com"><img alt="Email: h.tunay.celik@gmail.com" src="assets/btn-email.svg" height="48"></a>
-  <img alt="Oracle Cloud Infrastructure 2025 Certified Foundations Associate" src="assets/btn-oracle.svg" height="48">
+  <a href="https://www.huseyintunaycelik.xyz"><img alt="Portfolio: huseyintunaycelik.xyz" src="assets/btn-portfolio.svg" width="24%"></a>
+  <a href="https://linkedin.com/in/huseyin-tunay-celik"><img alt="LinkedIn: huseyin-tunay-celik" src="assets/btn-linkedin.svg" width="24%"></a>
+  <a href="mailto:h.tunay.celik@gmail.com"><img alt="Email: h.tunay.celik@gmail.com" src="assets/btn-email.svg" width="24%"></a>
+  <a href="https://www.oracle.com/education/certification/"><img alt="Oracle Cloud Infrastructure 2025 Certified Foundations Associate" src="assets/btn-oracle.svg" width="24%"></a>
 </p>
 
 I build web, mobile and desktop software end to end: the React screen, the API, the database and the cloud it runs on.
-I use LLMs as engineering tools every day, wiring agents into build, review and bug-hunting workflows, and I send the bugs
-I find to the projects that own them. Final-year Computer Science student at WSB Merito University Wrocław (B.Eng., Feb 2027).
+I use LLMs as engineering tools every day, and I send the bugs I find to the projects that own them.
+Final-year Computer Science student at WSB Merito University Wrocław (B.Eng., Feb 2027).
 
-## Now
+<a href="https://linkedin.com/in/huseyin-tunay-celik"><img alt="Now: back end at BlueSense, open source at Voxgig, Nest2Move, Birthday Messaging and the B.Eng. thesis" src="assets/now.svg" width="100%"></a>
 
-<a href="https://linkedin.com/in/huseyin-tunay-celik"><img alt="BlueSense, Voxgig, Nest2Move and Birthday Messaging: current roles" src="assets/now.svg" width="100%"></a>
-
-## Open source
-
-Refreshed daily from the GitHub API. Each card opens my pull requests in that project.
+<a href="https://github.com/pulls?q=is%3Apr+author%3ATunaycel+-user%3ATunaycel+is%3Apublic"><img alt="Open source pull requests, merged and in review, refreshed daily from the GitHub API" src="assets/oss.svg" width="100%"></a>
 
 <!-- OSS:START -->
-<a href="https://github.com/nordstjernen-web/nordstjernen-sol-browser/pulls?q=is%3Apr+author%3ATunaycel"><img alt="nordstjernen-web/nordstjernen-sol-browser: 34 merged, 1 in review" src="assets/oss/nordstjernen-web--nordstjernen-sol-browser.svg" width="100%"></a>
-<a href="https://github.com/Git-Hospital/helmbulance/pulls?q=is%3Apr+author%3ATunaycel"><img alt="Git-Hospital/helmbulance: 11 merged, 0 in review" src="assets/oss/Git-Hospital--helmbulance.svg" width="100%"></a>
-<a href="https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3ATunaycel"><img alt="assistant-ui/assistant-ui: 5 merged, 0 in review" src="assets/oss/assistant-ui--assistant-ui.svg" width="100%"></a>
-<a href="https://github.com/voxgig/apidef/pulls?q=is%3Apr+author%3ATunaycel"><img alt="voxgig/apidef: 1 merged, 0 in review" src="assets/oss/voxgig--apidef.svg" width="100%"></a>
-<a href="https://github.com/anthropics/sandbox-runtime/pulls?q=is%3Apr+author%3ATunaycel"><img alt="anthropics/sandbox-runtime: 0 merged, 2 in review" src="assets/oss/anthropics--sandbox-runtime.svg" width="100%"></a>
-<a href="https://github.com/qmonnet/awesome-ebpf/pulls?q=is%3Apr+author%3ATunaycel"><img alt="qmonnet/awesome-ebpf: 0 merged, 1 in review" src="assets/oss/qmonnet--awesome-ebpf.svg" width="100%"></a>
-<a href="https://github.com/magnologan/awesome-k8s-security/pulls?q=is%3Apr+author%3ATunaycel"><img alt="magnologan/awesome-k8s-security: 0 merged, 1 in review" src="assets/oss/magnologan--awesome-k8s-security.svg" width="100%"></a>
-<a href="https://github.com/UKGovernmentBEIS/control-arena/pulls?q=is%3Apr+author%3ATunaycel"><img alt="UKGovernmentBEIS/control-arena: 0 merged, 1 in review" src="assets/oss/UKGovernmentBEIS--control-arena.svg" width="100%"></a>
+<p align="center"><sub><a href="https://github.com/nordstjernen-web/nordstjernen-sol-browser/pulls?q=is%3Apr+author%3ATunaycel">nordstjernen-web/nordstjernen-sol-browser</a> · <a href="https://github.com/Git-Hospital/helmbulance/pulls?q=is%3Apr+author%3ATunaycel">Git-Hospital/helmbulance</a> · <a href="https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3ATunaycel">assistant-ui/assistant-ui</a> · <a href="https://github.com/voxgig/apidef/pulls?q=is%3Apr+author%3ATunaycel">voxgig/apidef</a> · <a href="https://github.com/anthropics/sandbox-runtime/pulls?q=is%3Apr+author%3ATunaycel">anthropics/sandbox-runtime</a> · <a href="https://github.com/qmonnet/awesome-ebpf/pulls?q=is%3Apr+author%3ATunaycel">qmonnet/awesome-ebpf</a> · <a href="https://github.com/magnologan/awesome-k8s-security/pulls?q=is%3Apr+author%3ATunaycel">magnologan/awesome-k8s-security</a> · <a href="https://github.com/UKGovernmentBEIS/control-arena/pulls?q=is%3Apr+author%3ATunaycel">UKGovernmentBEIS/control-arena</a></sub></p>
 <!-- OSS:END -->
 
-## Thesis
+<a href="https://www.huseyintunaycelik.xyz"><img alt="Thesis: automated incident response under Zero Trust, MTTR reduction in Microsoft Azure IaaS" src="assets/thesis.svg" width="100%"></a>
 
-**Automated incident response under Zero Trust: MTTR reduction in Microsoft Azure IaaS** · B.Eng., defence Feb 2027
+<!-- WORK:START -->
+<p>
+<a href="https://github.com/Tunaycel/computer-guardian"><img alt="computer-guardian: Windows storage review: SHA-256 duplicate analysis and a journaled, no-overwrite quarantine." src="assets/work/computer-guardian.svg" width="49%"></a>
+<a href="https://github.com/Tunaycel/resend-voxgig-sdk"><img alt="resend-voxgig-sdk: TypeScript SDK generated from Resend&#39;s OpenAPI spec, 522 tests on Ubuntu and Windows CI." src="assets/work/resend-voxgig-sdk.svg" width="49%"></a>
+</p>
+<p>
+<a href="https://github.com/Tunaycel/jostraca-critical-review/blob/main/article.md"><img alt="jostraca-critical-review: Critical essay on Voxgig&#39;s code generator: what survives when generated code is edited by hand." src="assets/work/jostraca-critical-review.svg" width="49%"></a>
+<a href="https://github.com/Tunaycel/portfolio"><img alt="portfolio: My site as one scroll-driven descent through a 3D world." src="assets/work/portfolio.svg" width="49%"></a>
+</p>
+<p>
+<a href="https://github.com/Tunaycel/emlakplus-ai-case-study"><img alt="emlakplus: Real-estate CRM and AI marketing SaaS. I owned the frontend in a team of three." src="assets/work/emlakplus.svg" width="49%"></a>
+<a href="https://github.com/Tunaycel/data-stock-case-study"><img alt="data-stock: Inventory system: I built the campaign pricing engine and the multi-warehouse base." src="assets/work/data-stock.svg" width="49%"></a>
+</p>
+<!-- WORK:END -->
 
-- An SSH brute-force against a monitored host is caught by a Sentinel KQL rule and blocked by a Logic App, with no human in the loop.
-- Mean Time to Respond is measured over repeated scripted trials and split into ingestion, detection and response latency.
-- The whole lab is code: seven Terraform modules, one-command deploy and teardown, least-privilege identities, CI on every PR.
+<img alt="Stats: upstream pull requests, own pull requests, contributions, weekly activity and languages" src="assets/stats.svg" width="100%">
 
-`Microsoft Sentinel` `KQL` `Logic Apps` `Azure Monitor` `Terraform` `NIST SP 800-207`
+**How I work** · one change per pull request, small enough to review in one sitting · every bug fix ships with the test that would have caught it · LLMs speed me up; review and tests decide what ships.
 
-## Selected work
+**Stack** · TypeScript, Python, Rust, C# · React, Next.js, React Native · FastAPI, Node.js, PostgreSQL, Redis · AWS, Azure, Docker, GitHub Actions · Playwright, Vitest, pytest
+**Languages** · English C1 · Turkish native · Polish A2
 
-- [**computer-guardian**](https://github.com/Tunaycel/computer-guardian) · Windows storage review with SHA-256 duplicate analysis and journaled, no-overwrite quarantine.
-  `Tauri` `Rust` `React`
-- [**resend-voxgig-sdk**](https://github.com/Tunaycel/resend-voxgig-sdk) · TypeScript SDK generated from Resend's OpenAPI spec, 522 tests on Ubuntu and Windows CI.
-  `TypeScript` `Voxgig`
-- [**jostraca-critical-review**](https://github.com/Tunaycel/jostraca-critical-review) · [Critical article](https://github.com/Tunaycel/jostraca-critical-review/blob/main/article.md) on Voxgig's code generator, backed by eight executable experiments on what survives when generated code is edited by hand.
-  `TypeScript` `Node.js`
-- [**PlusEmlak**](https://github.com/Tunaycel/emlakplus-ai-case-study) · Real-estate CRM and AI marketing SaaS; I owned the frontend in a team of three. *Case study.*
-  `Next.js 16` `React 19` `Playwright`
-- [**data-stock**](https://github.com/Tunaycel/data-stock-case-study) · Inventory system; I built the campaign pricing engine and the multi-warehouse base. *Case study.*
-  `FastAPI` `PostgreSQL`
-- [**portfolio**](https://github.com/Tunaycel/portfolio) · My site as one scroll-driven descent through a 3D world.
-  `Next.js` `React Three Fiber`
-
-## By the numbers
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
-  <img alt="Pull requests merged upstream and in review, pull requests in my own repositories, yearly contributions, weekly activity and languages" src="assets/metrics-light.svg" width="100%">
-</picture>
-
-## How I work
-
-- **One change, one pull request,** small enough to review in one sitting.
-- **Every bug fix ships with the test that would have caught it.**
-- **LLMs speed me up; review and tests decide what ships.**
-
-- **Stack** · TypeScript, Python, Rust, C# · React, Next.js, React Native · FastAPI, Node.js, PostgreSQL, Redis · AWS, Azure, Docker, GitHub Actions · Playwright, Vitest, pytest
-- **Languages** · English C1 · Turkish native · Polish A2
-
-<p align="center"><sub>Open to full-time roles · Wrocław on-site, hybrid or remote within the EU</sub></p>
+<a href="mailto:h.tunay.celik@gmail.com"><img alt="Open to full-time roles in Wrocław, hybrid or remote within the EU" src="assets/status.svg" width="100%"></a>
