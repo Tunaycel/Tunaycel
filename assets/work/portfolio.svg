@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="168" viewBox="0 0 430 168" role="img" aria-label="portfolio: My site as one scroll-driven descent through a 3D world.">
+<style>text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}</style>
+<rect x="0.5" y="0.5" width="429" height="167" rx="10" fill="#06080c" stroke="#1b2330"/>
+<rect x="24" y="25" width="10" height="10" fill="#2aa7d6"/>
+<text x="42" y="35" font-size="16" font-weight="700" fill="#9fe3ff">portfolio</text>
+<rect x="378" y="18" width="7" height="7" fill="#0e6a8f"/><rect x="387" y="18" width="7" height="7" fill="#0b3b52"/><rect x="396" y="18" width="7" height="7" fill="#2aa7d6"/><rect x="396" y="27" width="7" height="7" fill="#2aa7d6"/><rect x="378" y="36" width="7" height="7" fill="#2aa7d6"/>
+<text x="24" y="70" font-size="13" fill="#c9d1d9">My site as one scroll-driven descent through a</text>
+<text x="24" y="90" font-size="13" fill="#c9d1d9">3D world.</text>
+<rect x="24" y="137" width="9" height="9" fill="#3178c6"/>
+<text x="40" y="146" font-size="12" fill="#e6edf3">TypeScript</text>
+<text x="126" y="146" font-size="12" fill="#7d8590">Next.js · R3F</text>
+</svg>
